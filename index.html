@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>卯酉记账 · 四川卯酉文化传播有限公司</title>
+<meta name="description" content="卯酉记账：说一句话就记好账，个人和公司的账分开管。四川卯酉文化传播有限公司出品。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html">卯酉<span>记账</span></a>
+<ul>
+<li><a href="index.html" class="cur">首页</a></li>
+<li><a href="about.html">关于我们</a></li>
+<li><a href="contact.html">联系我们</a></li>
+<li><a href="privacy.html">隐私政策</a></li>
+</ul>
+</div></header>
+<section class="hero"><div class="wrap">
+<h1 class="brand">卯酉记账</h1>
+<div class="countdown" id="cd" data-start="2026-12-18T00:00:00+08:00" data-end="2027-03-18T00:00:00+08:00">
+<div class="cd-row">
+<span class="cd-label" id="cd-label">距离内测还有</span>
+<span class="cd-num" id="cd-num">90 天</span>
+</div>
+<div class="cd-bar"><div class="cd-fill" id="cd-fill"></div></div>
+<div class="cd-note">目标：2027 年 3 月 18 日开始内测（北京时间）</div>
+</div>
+<p class="slogan">说一句话，账就记好了</p>
+<p class="lead">卯酉记账是一款面向个人、家庭和小微企业的记账 App。个人的钱和公司的钱分开记、一起看，该报的税、该交的费，提前提醒你。</p>
+</div></section>
+<script>
+(function(){
+  var el=document.getElementById('cd'); if(!el) return;
+  var start=new Date(el.dataset.start).getTime(), end=new Date(el.dataset.end).getTime();
+  var num=document.getElementById('cd-num'), fill=document.getElementById('cd-fill'), label=document.getElementById('cd-label');
+  function pad(n){return (n<10?'0':'')+n;}
+  function tick(){
+    var now=Date.now(), left=end-now;
+    var pct=Math.min(100,Math.max(0,(now-start)/(end-start)*100));
+    fill.style.width=pct.toFixed(2)+'%';
+    if(left<=0){label.textContent='内测已开始';num.textContent='';return;}
+    var d=Math.floor(left/864e5), h=Math.floor(left%864e5/36e5), m=Math.floor(left%36e5/6e4), s=Math.floor(left%6e4/1e3);
+    num.innerHTML='<b>'+d+'</b> 天 <b>'+pad(h)+'</b> 时 <b>'+pad(m)+'</b> 分 <b>'+pad(s)+'</b> 秒';
+  }
+  tick(); setInterval(tick,1000);
+})();
+</script>
+<main><div class="wrap">
+<h2>我们想做好的几件事</h2>
+<div class="grid">
+<div class="card"><h3>开口就能记</h3><p>“中午吃面十八块，微信付的”，说完就记好。语音在手机本机识别，录音不离开你的手机。</p></div>
+<div class="card"><h3>少动手</h3><p>付完款自动生成一笔账，等你确认；月底导入微信、支付宝账单核对，漏记的补上，重复的不会记两次。</p></div>
+<div class="card"><h3><span class="tag me">个人</span><span class="tag biz">公司</span>两本账</h3><p>个人开销和公司收支分开记，不串账；老板垫付、公司报销，一笔一笔说得清。</p></div>
+<div class="card"><h3>按期要办的事不落下</h3><p>水电燃气、房租物业、车险年检、证件到期，小微企业的申报期限，都提前提醒，一点就能去办。</p></div>
+</div>
+<h2>你的账，只属于你</h2>
+<p class="note">账目首先保存在你自己的手机里，加密存储；需要在多台设备同步时，数据加密后存放在中华人民共和国境内的服务器。我们不出售、不出租你的任何数据。</p>
+<h2>什么时候能用</h2>
+<p>卯酉记账正在开发和内部测试中，计划先在苹果和安卓手机上推出。上线后会在这里第一时间公布下载方式。想提前了解，欢迎<a href="contact.html">联系我们</a>。</p>
+</div></main>
+<footer><div class="wrap">
+<p>© 2026 四川卯酉文化传播有限公司　Sichuan Maoyou Cultural Communication Co., Ltd.</p>
+<p>联系邮箱：<a href="mailto:support@maoyoujz.com">support@maoyoujz.com</a></p>
+</div></footer>
+</body>
+</html>
